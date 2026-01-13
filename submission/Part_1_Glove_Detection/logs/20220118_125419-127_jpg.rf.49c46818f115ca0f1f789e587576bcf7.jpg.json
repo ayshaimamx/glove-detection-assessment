@@ -1,0 +1,25 @@
+{
+  "filename": "20220118_125419-127_jpg.rf.49c46818f115ca0f1f789e587576bcf7.jpg",
+  "detections": [
+    {
+      "label": "gloved_hand",
+      "confidence": 0.83,
+      "bbox": [
+        555,
+        936,
+        675,
+        1063
+      ]
+    },
+    {
+      "label": "gloved_hand",
+      "confidence": 0.72,
+      "bbox": [
+        697,
+        873,
+        796,
+        984
+      ]
+    }
+  ]
+}
